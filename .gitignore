@@ -1,0 +1,7 @@
+.DS_Store
+*.csv
+*.pdf
+*.docx
+!FBA Coursework 25-26.pdf
+*.pkl
+*.joblib
